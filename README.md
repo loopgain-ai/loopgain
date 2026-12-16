@@ -24,7 +24,7 @@ Works for **any iterative AI workflow with a measurable error signal** — verif
 
 ### Also from LoopGain Technologies: RailSpec
 
-**RailSpec** keeps AI coding agents inside the rules you set. Write your intent once in `intent.yaml`, generate Vitest or pytest edge cases from it, and enforce hard guardrails before every tool call, with no LLM in the loop. Apache-2.0, works with Claude Code, Cursor, Codex and Antigravity.
+Your AGENTS.md rules are suggestions an agent can forget. **RailSpec** turns them into a contract it can't. Describe a feature in plain English, and your coding agent maps the fuzzy words to your real schema and works out the edge cases with you in one `intent.yaml`. RailSpec compiles that into Vitest or pytest tests, blocks rule-breaking tool calls before they run, and flags drift between spec and code in CI. Apache-2.0; works with Claude Code, Cursor, Codex and Antigravity.
 
 `npx railspec init` · [railspec.dev](https://railspec.dev) · [GitHub](https://github.com/loopgain-ai/railspec)
 
